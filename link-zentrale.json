@@ -1,0 +1,11 @@
+{
+  "beschreibung": "Bilder & Videos sortieren, Doppelte löschen, KI-Suche nach Hund/Katze/Person, Tier-Tagebuch für Instagram/TikTok/Facebook",
+  "tester_text": "Bitte testen: 🔎 Suche → Hunde → Bild von Nalani antippen → Seite anlegen → 📸 Beitrag. Erster Scan dauert etwas, App offen lassen.",
+  "links": [
+    {
+      "name": "📘 Anleitung",
+      "url": "https://github.com/tinoknopp-rgb/GalerieKI-Updates#readme",
+      "info": "Kurzanleitung"
+    }
+  ]
+}
